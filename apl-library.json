@@ -1,0 +1,20 @@
+{
+  "name": "pytubefix",
+  "package": "pytubefix",
+  "version": "1.0.0",
+  "title": "مكتبة pytubefix — مكتبة pytubefix للغة APL للغة APL",
+  "description": "مكتبة pytubefix للغة APL. كلمات عربية للغة APL تلف حزمة pytubefix.",
+  "entry": "pytubefix_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytubefix"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytubefix"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytubefix"
+}
